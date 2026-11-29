@@ -12,17 +12,27 @@ license, and indicate if changes were made.
 
 ---
 
-Applies to: the prose in the markdown cells of `can_we_trust_ai_outputs.ipynb` and in
+Applies to: the prose in the markdown cells of `can_we_trust_ai_outputs.ipynb`, in
 `can_we_trust_ai_outputs.html`; the inline SVG figures; the four synthetic
 patient records (REC-001 to REC-004), their identifier and clinical-fact lists,
-the ward diagnosis log and the expense examples; the recorded model attempts at
-de-identifying each record (pre-written by Gemini 3.7 Flash, then curated by the
-authors); `README.md`; and `facilitator_guide.md`.
+the ward diagnosis log, the five REC-003 rewrites used in the training run, the
+Section 8 code and math examples, the quiz, and the expense examples; the recorded model attempts at
+de-identifying each record (the four records, their identifier and fact lists
+and the attempts were generated with Gemini 3.7 Flash, then curated by the
+authors); `README.md`; `facilitator_guide.md`; and `deck.pdf`.
 
-The Python code in the notebook's code cells and in the HTML file is MIT (see
-LICENSE-CODE). Where record text or a recorded attempt appears as a string
-literal inside a code cell, the text is CC BY 4.0 and the surrounding code is
-MIT.
+AI use: an AI assistant helped draft the quiz and some cuts in this revision; the
+authors edited that material and wrote the rest of the text. The code is covered
+by LICENSE-CODE, which has its own AI-use note.
+
+The Python code in the notebook's code cells and in the HTML file is licensed
+under the Apache License 2.0 (see LICENSE-CODE). Where record text or a
+recorded attempt appears as a string literal inside a code cell, the text is
+CC BY 4.0 and the surrounding code is Apache-2.0.
+
+Not covered: the NeurIPS, UNICAMP, FEEC, AIMS and recod.ai logos shown on the page and in `deck.pdf` are
+marks of their owners, used for identification only (the AIMS logo with the
+lab's permission), and are not licensed under CC BY 4.0. The bundled fonts keep their own licenses (see LICENSE-CODE).
 
 All records, names, identifiers and incidents are invented for this lesson. No
 real person, patient or event is represented.
