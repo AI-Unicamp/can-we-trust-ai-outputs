@@ -1,0 +1,27 @@
+{
+  "title": "Can we trust AI outputs? Learning what deterministic verifiers can, and cannot, guarantee",
+  "upload_type": "lesson",
+  "description": "Teaching materials for the NeurIPS 2026 Education Track. A lesson on what a deterministic verifier can and cannot guarantee, built around the de-identification of synthetic patient records, with a link to reinforcement learning from verifiable rewards (RLVR). The package contains a Jupyter notebook, a self-contained web page that runs the same Python in the browser, a facilitator guide, a slide deck and the two-page paper.",
+  "creators": [
+    {
+      "name": "Pincinato, Davi",
+      "affiliation": "Universidade Estadual de Campinas (UNICAMP), Brazil"
+    },
+    {
+      "name": "Costa, Paula Dornhofer Paro",
+      "affiliation": "Universidade Estadual de Campinas (UNICAMP), Brazil"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "2.0.0",
+  "keywords": [
+    "deterministic verifiers",
+    "verifiable rewards",
+    "RLVR",
+    "reward hacking",
+    "de-identification",
+    "education"
+  ]
+}
